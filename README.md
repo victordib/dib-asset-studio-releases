@@ -28,6 +28,20 @@ O app procura versões novas sozinho. Quando encontra uma, baixa em segundo plan
 
 As versões anteriores à 0.2.19 não têm a atualização automática: quem estiver nelas precisa instalar a versão nova uma vez, manualmente.
 
+## Capturas
+
+**Painel**: visão geral da pasta aberta: tamanho, integridade, escrow e arquivos duplicados.
+![Painel](assets/painel.png)
+
+**Conflitos de Mapa**: onde um mapa atrapalha o outro, com o que fazer em cada caso.
+![Conflitos de Mapa](assets/mapas-conflitos.png)
+
+**Texturas dos mapas**: economia estimada por preset e os arquivos que mais ganham.
+![Texturas dos mapas](assets/mapas-texturas.png)
+
+**Otimizador de Roupas**: análise das texturas e modelos, com a economia antes de aplicar.
+![Otimizador de Roupas](assets/roupas.png)
+
 ## O que o app faz
 
 - **Explorador de Assets:** abre uma pasta de resources ou um arquivo compactado e mostra o que tem dentro: veículos, roupas, mapas, arquivos duplicados e arquivos com escrow.
