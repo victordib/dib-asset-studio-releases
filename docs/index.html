@@ -17,13 +17,14 @@ h1{font-size:44px;margin:24px 0 12px;font-weight:700}.hero p{color:var(--muted);
 .c h3{margin:0 0 8px}.c p{margin:0;color:var(--muted);font-size:15px}
 #rel .c{margin-bottom:12px}#rel h3 span{color:var(--faint);font-weight:400;font-size:14px;margin-left:8px}
 footer{border-top:1px solid var(--line);padding:24px 0;color:var(--faint);font-size:14px}
+.t{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center;margin:16px 0 48px}.t img{width:100%;border-radius:8px;border:1px solid var(--line)}.t ol{color:var(--muted);padding-left:20px}.t h3{margin:0 0 8px}@media(max-width:760px){.t{grid-template-columns:1fr}}
 </style></head><body>
 <div class="w">
 <nav><img src="https://raw.githubusercontent.com/victordib/dib-asset-studio-releases/main/assets/logo.png" alt=""><div><b>Dib Asset Studio</b><small>DIBEIRA STUDIOS</small></div></nav>
 <section class="hero"><img src="https://raw.githubusercontent.com/victordib/dib-asset-studio-releases/main/assets/logo.png" alt="DIB">
 <h1>Seus assets de FiveM, organizados e leves.</h1>
 <p>Otimize roupas, encontre conflitos entre mapas e cuide das liveries dos carros, sem estragar os arquivos originais.</p>
-<a class="btn" href="https://github.com/victordib/dib-asset-studio-releases/releases/latest">Baixar para Windows</a><a class="btn o" href="#rel">Novidades</a></section>
+<a class="btn" href="https://github.com/victordib/dib-asset-studio-releases/releases/latest">Baixar para Windows</a><a class="btn o" href="#ajuda">Como usar</a></section>
 <div class="eb">Módulos</div>
 <div class="g">
 <div class="c"><h3>Otimizador de Roupas</h3><p>Reduz o peso das texturas de roupa com níveis Conservador, Equilibrado e Agressivo, mostrando a economia antes de aplicar.</p></div>
@@ -32,7 +33,7 @@ footer{border-top:1px solid var(--line);padding:24px 0;color:var(--faint);font-s
 <div class="c"><h3>Seguro por padrão</h3><p>Gera uma cópia corrigida ou altera no lugar com backup restaurável. Arquivos com escrow nunca são tocados.</p></div>
 <div class="c"><h3>Atualiza sozinho</h3><p>O app baixa as versões novas em segundo plano e avisa quando é só reiniciar.</p></div>
 </div>
-<div class="eb">Novidades</div><div id="rel" style="margin:16px 0 72px"><p style="color:var(--faint)">Carregando…</p></div>
+<div class="eb" id="ajuda">Como usar</div><div class="t"><img src="https://raw.githubusercontent.com/victordib/dib-asset-studio-releases/main/assets/painel.png" alt="Primeiros passos"><div><h3>Primeiros passos</h3><ol><li>Baixe e instale o app. As próximas versões chegam sozinhas.</li><li>Clique em <b>Abrir pasta</b> no topo e escolha a pasta dos seus resources.</li><li>A mesma pasta já fica disponível em todas as abas.</li></ol></div></div><div class="t"><img src="https://raw.githubusercontent.com/victordib/dib-asset-studio-releases/main/assets/roupas.png" alt="Otimizar roupas"><div><h3>Otimizar roupas</h3><ol><li>Abra a aba <b>Otimizador de Roupas</b>.</li><li>Escolha o nível: Conservador, Equilibrado ou Agressivo.</li><li>Confira a economia estimada e aplique: gere uma cópia ou altere no lugar com backup.</li></ol></div></div><div class="t"><img src="https://raw.githubusercontent.com/victordib/dib-asset-studio-releases/main/assets/mapas-conflitos.png" alt="Resolver conflitos de mapa"><div><h3>Resolver conflitos de mapa</h3><ol><li>Abra <b>Conflitos de Mapa</b> e analise a pasta.</li><li>Veja arquivos repetidos, interiores sobrepostos e props duplicados.</li><li>Marque o que quer corrigir e escolha qual versão ou resource fica.</li></ol></div></div><div class="t"><img src="https://raw.githubusercontent.com/victordib/dib-asset-studio-releases/main/assets/mapas-texturas.png" alt="Texturas dos mapas"><div><h3>Texturas dos mapas</h3><ol><li>Na aba de texturas, analise as YTDs dos mapas.</li><li>Roupas e carros ficam de fora automaticamente.</li><li>Aplique o nível desejado. Arquivos com escrow nunca são alterados.</li></ol></div></div><div class="eb">Novidades</div><div id="rel" style="margin:16px 0 72px"><p style="color:var(--faint)">Carregando…</p></div>
 <footer>© Dibeira Studios</footer></div>
 <script>
 fetch('https://api.github.com/repos/victordib/dib-asset-studio-releases/releases?per_page=5').then(r=>r.json()).then(rs=>{
