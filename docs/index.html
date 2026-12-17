@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dib Asset Studio</title>
+<style>
+:root{--bg:#0f1218;--panel:#141820;--p2:#1b2029;--raised:#252b36;--line:rgb(255 255 255/.07);--fg:#fff;--muted:#b9bec7;--faint:#78818e;--accent:#d82b2e;--accent-s:#eb383b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 Inter,'Segoe UI',system-ui,sans-serif}
+.w{max-width:1040px;margin:0 auto;padding:0 24px}
+nav{display:flex;align-items:center;gap:12px;padding:20px 0;border-bottom:1px solid var(--line)}
+nav img{height:32px}nav b{font-weight:600}nav small{display:block;font-size:10.5px;letter-spacing:.12em;color:var(--muted);font-weight:600}
+.hero{padding:96px 0 72px;text-align:center}.hero img{height:72px}
+h1{font-size:44px;margin:24px 0 12px;font-weight:700}.hero p{color:var(--muted);max-width:620px;margin:0 auto 32px}
+.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;padding:12px 24px;border-radius:6px;font-weight:600}
+.btn:hover{background:var(--accent-s)}.btn.o{background:none;border:1px solid rgb(255 255 255/.12);margin-left:8px}
+.eb{font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin:16px 0 72px}
+.c{background:var(--p2);border:1px solid var(--line);border-radius:8px;padding:24px;box-shadow:0 4px 16px rgb(0 0 0/.28)}
+.c h3{margin:0 0 8px}.c p{margin:0;color:var(--muted);font-size:15px}
+#rel .c{margin-bottom:12px}#rel h3 span{color:var(--faint);font-weight:400;font-size:14px;margin-left:8px}
+footer{border-top:1px solid var(--line);padding:24px 0;color:var(--faint);font-size:14px}
+</style></head><body>
+<div class="w">
+<nav><img src="https://raw.githubusercontent.com/victordib/dib-asset-studio-releases/main/assets/logo.png" alt=""><div><b>Dib Asset Studio</b><small>DIBEIRA STUDIOS</small></div></nav>
+<section class="hero"><img src="https://raw.githubusercontent.com/victordib/dib-asset-studio-releases/main/assets/logo.png" alt="DIB">
+<h1>Seus assets de FiveM, organizados e leves.</h1>
+<p>Otimize roupas, encontre conflitos entre mapas e cuide das liveries dos carros, sem estragar os arquivos originais.</p>
+<a class="btn" href="https://github.com/victordib/dib-asset-studio-releases/releases/latest">Baixar para Windows</a><a class="btn o" href="#rel">Novidades</a></section>
+<div class="eb">Módulos</div>
+<div class="g">
+<div class="c"><h3>Otimizador de Roupas</h3><p>Reduz o peso das texturas de roupa com níveis Conservador, Equilibrado e Agressivo, mostrando a economia antes de aplicar.</p></div>
+<div class="c"><h3>Conflitos de Mapa</h3><p>Aponta arquivos repetidos, interiores no mesmo lugar e props duplicados, e corrige automaticamente o que você marcar.</p></div>
+<div class="c"><h3>Liveries</h3><p>Confere e organiza as liveries dos veículos do seu servidor.</p></div>
+<div class="c"><h3>Seguro por padrão</h3><p>Gera uma cópia corrigida ou altera no lugar com backup restaurável. Arquivos com escrow nunca são tocados.</p></div>
+<div class="c"><h3>Atualiza sozinho</h3><p>O app baixa as versões novas em segundo plano e avisa quando é só reiniciar.</p></div>
+</div>
+<div class="eb">Novidades</div><div id="rel" style="margin:16px 0 72px"><p style="color:var(--faint)">Carregando…</p></div>
+<footer>© Dibeira Studios</footer></div>
+<script>
+fetch('https://api.github.com/repos/victordib/dib-asset-studio-releases/releases?per_page=5').then(r=>r.json()).then(rs=>{
+const el=document.getElementById('rel');el.innerHTML='';
+for(const r of rs){const c=document.createElement('div');c.className='c';
+const h=document.createElement('h3');h.textContent=r.name||r.tag_name;const s=document.createElement('span');s.textContent=new Date(r.published_at).toLocaleDateString('pt-BR');h.append(s);
+const p=document.createElement('p');p.style.whiteSpace='pre-line';p.textContent=(r.body||'').replace(/[#*]/g,'').trim();c.append(h,p);el.append(c)}
+}).catch(()=>{document.getElementById('rel').innerHTML='<p style="color:var(--faint)">Veja as novidades no GitHub.</p>'})
+</script></body></html>
