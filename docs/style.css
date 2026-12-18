@@ -64,3 +64,33 @@ section.w:nth-of-type(even){background:linear-gradient(180deg,transparent,rgb(20
 .split>img.shot,section>img.shot{position:relative}
 .shot{box-shadow:0 24px 64px rgb(0 0 0/.55),0 0 80px rgb(216 43 46/.18),0 0 0 1px rgb(216 43 46/.12)}
 .hero{position:relative}.hero:before{content:"";position:absolute;left:50%;top:40px;width:560px;height:320px;transform:translateX(-50%);background:radial-gradient(closest-side,rgb(216 43 46/.28),transparent);z-index:-1}
+/* ícones e menu */
+.c .i i{font-size:20px;line-height:1}
+nav .nl{display:flex;gap:4px;margin-right:8px}
+nav a.l{border-radius:0;padding:8px 10px}nav a.l:hover{background:none;color:#fff}
+nav a.on{background:none;box-shadow:inset 0 -2px var(--a);color:#fff}
+.mt{display:none;background:none;border:1px solid var(--ls);color:#fff;width:40px;height:40px;border-radius:6px;font-size:20px;cursor:pointer;margin-left:8px}
+/* celular */
+@media(max-width:860px){
+ .mt{display:grid;place-items:center;order:3}
+ nav .nl{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;gap:0;margin:0;background:rgb(15 18 24/.97);border-bottom:1px solid var(--line);padding:8px 24px 16px}
+ body.mo nav .nl{display:flex}
+ nav .nl a.l{padding:14px 0;border-bottom:1px solid var(--line);font-size:16px}nav .nl a.on{box-shadow:inset 3px 0 var(--a);padding-left:12px}
+ nav small{display:none}
+ .split{grid-template-columns:1fr;gap:32px}
+ section.w{padding:56px 20px}.w{padding:0 20px}.w.ph{padding:64px 20px 16px}
+ .hero{padding:72px 0 48px}.hero img.logo{height:64px}.lead{font-size:16px}
+ .hero .btn{display:block;margin:0 0 12px}.hero .btn+.btn{margin-left:0}
+ .g{grid-template-columns:1fr;gap:16px;margin-top:24px}.c{padding:24px}
+ h2{font-size:24px}.cta{padding:48px 20px;margin-top:32px}
+ footer .w{flex-direction:column}
+ .bgfx i{filter:blur(70px);transform:scale(.6)}
+}
+@media(max-width:860px){
+ .w.hero{padding:64px 20px 40px}
+ .hero h1{font-size:30px}
+ .hero .btn{max-width:360px;margin:0 auto 12px}
+ header .w{padding:0 16px}nav{gap:8px}nav b{font-size:15px}
+ nav .btn.s{padding:7px 12px}
+ section.w>img.shot{margin:0 auto}
+}
